@@ -7,3 +7,6 @@
 
   ㅤㅤ 
 w2i  freely   ㅤㅤㅤㅤㅤㅤㅤㅤc + h enc
+
+<img width="340" height="362" alt="image" src="https://github.com/user-attachments/assets/5208bda5-ebfc-43cc-bc13-971ace77712f" />
+wow
